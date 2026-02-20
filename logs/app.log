@@ -1,0 +1,59 @@
+2026-02-20 20:35:37,425 - INFO - Reconciliation Completed. Result:
+   claim_id  amount match_status
+0         1   500.0      matched
+1         2   750.0    unmatched
+2         3   300.0    unmatched
+2026-02-20 21:18:04,392 - INFO - Reconciliation Completed. Result:
+   claim_id  amount match_status
+0         1   500.0      matched
+1         2   750.0    unmatched
+2         3   300.0    unmatched
+2026-02-20 21:19:44,129 - INFO - Reconciliation Completed. Result:
+   claim_id  amount match_status
+0         1   500.0      matched
+1         2   750.0    unmatched
+2         3   300.0    unmatched
+2026-02-20 21:20:52,353 - INFO - Reconciliation Completed. Result:
+   claim_id  amount match_status
+0         1   500.0      matched
+1         2   750.0    unmatched
+2         3   300.0    unmatched
+2026-02-20 21:20:52,684 - INFO - Open & Escalated Tickets:
+   ticket_id  ...  escalated_to
+0          4  ...     Team Lead
+1          4  ...     Team Lead
+
+[2 rows x 10 columns]
+2026-02-20 21:31:26,507 - INFO - Reconciliation Completed. Result:
+   claim_id  amount match_status
+0         1   500.0      matched
+1         2   750.0    unmatched
+2         3   300.0    unmatched
+2026-02-20 21:31:26,833 - INFO - Open & Escalated Tickets:
+   ticket_id  user_id  ... max_response_time escalated_to
+0          4      NaN  ...   0 days 02:00:00    Team Lead
+1          4      NaN  ...   0 days 02:00:00    Team Lead
+
+[2 rows x 10 columns]
+2026-02-20 21:33:10,874 - INFO - Reconciliation Completed. Result:
+   claim_id  amount match_status
+0         1   500.0      matched
+1         2   750.0    unmatched
+2         3   300.0    unmatched
+2026-02-20 21:33:10,898 - INFO - Open & Escalated Tickets:
+   ticket_id  user_id  ... max_response_time escalated_to
+0          4      NaN  ...   0 days 02:00:00    Team Lead
+1          4      NaN  ...   0 days 02:00:00    Team Lead
+
+[2 rows x 10 columns]
+2026-02-20 21:37:52,283 - INFO - Reconciliation Completed. Result:
+   claim_id  amount match_status
+0         1   500.0      matched
+1         2   750.0    unmatched
+2         3   300.0    unmatched
+2026-02-20 21:37:52,308 - INFO - Open & Escalated Tickets:
+   ticket_id  user_id  ... max_response_time escalated_to
+0          4      NaN  ...   0 days 02:00:00    Team Lead
+1          4      NaN  ...   0 days 02:00:00    Team Lead
+
+[2 rows x 10 columns]
