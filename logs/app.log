@@ -57,3 +57,67 @@
 1          4      NaN  ...   0 days 02:00:00    Team Lead
 
 [2 rows x 10 columns]
+2026-02-22 01:40:32,695 - INFO - Reconciliation Completed. Result:
+   claim_id  amount match_status
+0         1   500.0      matched
+1         2   750.0    unmatched
+2         3   300.0    unmatched
+2026-02-22 01:40:32,794 - INFO - Open & Escalated Tickets:
+   ticket_id  user_id  ... max_response_time escalated_to
+0          4      NaN  ...   0 days 02:00:00    Team Lead
+1          4      NaN  ...   0 days 02:00:00    Team Lead
+
+[2 rows x 10 columns]
+2026-02-22 01:43:41,304 - INFO - Reconciliation Completed. Result:
+   claim_id  amount match_status
+0         1   500.0      matched
+1         2   750.0    unmatched
+2         3   300.0    unmatched
+2026-02-22 01:54:17,288 - INFO - Reconciliation Completed. Result:
+   claim_id  amount match_status
+0         1   500.0      matched
+1         2   750.0    unmatched
+2         3   300.0    unmatched
+2026-02-22 02:01:01,233 - INFO - Reconciliation Completed. Result:
+   claim_id  amount match_status
+0         1   500.0      matched
+1         2   750.0    unmatched
+2         3   300.0    unmatched
+2026-02-22 02:01:01,322 - INFO - Open & Escalated Tickets:
+   ticket_id  user_id  ... max_response_time escalated_to
+0          4      NaN  ...   0 days 02:00:00    Team Lead
+1          4      NaN  ...   0 days 02:00:00    Team Lead
+
+[2 rows x 10 columns]
+2026-02-22 02:02:09,950 - INFO - Reconciliation Completed. Result:
+   claim_id  amount match_status
+0         1   500.0      matched
+1         2   750.0    unmatched
+2         3   300.0    unmatched
+2026-02-22 02:17:05,632 - INFO - Reconciliation Completed. Result:
+   claim_id  amount match_status
+0         1   500.0      matched
+1         2   750.0    unmatched
+2         3   300.0    unmatched
+2026-02-22 02:22:58,261 - INFO - Reconciliation Completed. Result:
+   claim_id  amount match_status
+0         1   500.0      matched
+1         2   750.0    unmatched
+2         3   300.0    unmatched
+2026-02-22 02:22:58,305 - INFO - Open & Escalated Tickets:
+   ticket_id  user_id  ... max_response_time escalated_to
+0          4      NaN  ...   0 days 02:00:00    Team Lead
+1          4      NaN  ...   0 days 02:00:00    Team Lead
+
+[2 rows x 10 columns]
+2026-02-22 02:23:40,092 - INFO - Reconciliation Completed. Result:
+   claim_id  amount match_status
+0         1   500.0      matched
+1         2   750.0    unmatched
+2         3   300.0    unmatched
+2026-02-22 02:23:40,112 - INFO - Open & Escalated Tickets:
+   ticket_id  user_id  ... max_response_time escalated_to
+0          4      NaN  ...   0 days 02:00:00    Team Lead
+1          4      NaN  ...   0 days 02:00:00    Team Lead
+
+[2 rows x 10 columns]
